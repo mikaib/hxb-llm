@@ -1,0 +1,11 @@
+{
+	"name": "hxb",
+	"version": "0.1.0",
+	"releasenote": "Initial release: read/write Haxe HXB files and archives, with a structured model, TypedExpr conversion and traversal utilities.",
+	"license": "MIT",
+	"description": "A friendly library for reading and writing Haxe HXB (Haxe Binary) files and archives. Reads everything the Haxe 5 compiler produces, exposes a clean structured model, converts to haxe.macro.TypedExpr-shaped values, and provides traversal/manipulation utilities.",
+	"contributors": [],
+	"tags": ["hxb", "binary", "serialization", "compiler", "macro", "typedexpr"],
+	"classPath": "src",
+	"dependencies": {}
+}

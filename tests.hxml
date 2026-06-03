@@ -1,0 +1,8 @@
+# Portable unit-test suite. Run from the library root:
+#   haxe tests.hxml
+# (set PATH/HAXE_STD_PATH to your Haxe 5 install first)
+-cp src
+-cp test
+-resource test/fixtures/sample.hxb@main.hxb
+-main RunTests
+--interp
